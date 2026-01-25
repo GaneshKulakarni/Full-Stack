@@ -1,0 +1,39 @@
+@media screen and (max-width:1000px) {
+    body {
+        background-color: rgba(255, 0, 0, 0.267);
+    }
+
+    nav {
+        flex-direction: column;
+    }
+
+    .slider {
+        height: 23vh;
+    }
+
+    .logo {
+        justify-content: center;
+        margin: 12px 0px;
+    }
+
+    nav ul {
+        justify-content: center;
+    }
+
+    .search {
+        justify-content: center;
+    }
+
+    .search input {
+        margin: 12x 16px
+    }
+
+    nav ul {
+        height: 35px;
+    }
+
+    .card-items img {
+        height: 140px;
+
+    }
+}

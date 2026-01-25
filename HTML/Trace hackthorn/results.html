@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Results - QuizMaster</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <h1>QuizMaster</h1>
+            </div>
+            <div class="theme-toggle">
+                <input type="checkbox" id="theme-switch" class="theme-switch">
+                <label for="theme-switch" class="theme-switch-label">
+                    <span class="theme-switch-icon"></span>
+                </label>
+            </div>
+        </header>
+
+        <main>
+            <section class="results-container">
+                <div class="results-header">
+                    <h2>Quiz Results</h2>
+                </div>
+
+                <div class="results-card">
+                    <div class="score-display">
+                        <!-- Score will be inserted here -->
+                    </div>
+
+                    <div class="stats-container">
+                        <!-- Stats will be inserted here -->
+                    </div>
+
+                    <div class="action-buttons">
+                        <button class="action-btn retry-btn">Try Again</button>
+                        <button class="action-btn home-btn">Back to Home</button>
+                        <button class="action-btn leaderboard-btn">View Leaderboard</button>
+                    </div>
+                </div>
+
+                <div class="summary-container">
+                    <!-- Question summary will be inserted here -->
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2023 QuizMaster. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="js/script.js" type="module"></script>
+</body>
+</html>

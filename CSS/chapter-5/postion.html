@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Postion</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            height: 2000px;
+        }
+
+        li {
+            display: inline;
+        }
+
+        header {
+            background-color: black;
+            color: white;
+            height: 75px;
+            position: sticky;
+            top: 0px;
+            z-index: 2;/*higher the z-index then it will totally apper at the webpage*/
+        }
+
+        p {
+            text-align: center;
+            border: 2px solid red;
+        }
+
+        .container {
+            background-color: aqua;
+            width: 50vw;
+            height: 50vh;
+            margin: auto;
+            /* position: relative; */
+            position: sticky;
+            z-index: 0;/*here x-index is less than the index value of the header that why the header will totally appear while container scroll*/
+          
+        }
+
+        .box {
+            height: 200px;
+            width: 300px;
+            background-color: rgba(230, 88, 88, 0.664);
+            /* position: relative; */
+            /* top:300px; */
+            bottom: 00px;
+            right: 0px;/* any one right or left is used with bottom or top when we use the fixed in the pposition*/
+            /* This will move it up by 300px */
+            /* left: 0px; */
+            /* position:absolute; */
+              /* position: fixed;*//*the position of the box will fixed irrespective of the scroll */
+            position: sticky;
+            z-index: 0;
+        }
+        .box2{
+            height: 200px;
+            width: 300px;
+            background-color: powderblue;
+            /* position: relative; */
+            /* position:absolute; */
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>Contact</li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="container">
+            <p>>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsa consequatur, eum aliquam dolorum
+                voluptatibus excepturi nemo voluptate totam laborum omnis?</p>
+            <div class="box">This a Box</div>
+            <div class="box2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi incidunt sed error dolore magnam, reprehenderit veniam nesciunt saepe libero officia quae. In magni eos at, officiis vel laboriosam culpa?</div>
+        </div>
+    </main>
+</body>
+
+</html>

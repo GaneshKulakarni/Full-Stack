@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #ccc;
+}
+.container{
+    max-width: 900px;
+    margin: 0 auto;
+}
+.apply_box{
+    background-color: #fff;
+    max-width: 600px;
+    padding: 20px;
+    margin: 0 auto;
+    margin-top: 50px;
+    box-shadow:4px 5px 3px rgba(1,1, 1, 0.1);
+    border-radius: 10px;
+}
+.title_small{
+    font-size: medium;
+}
+.form_container{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap: 20px;
+    
+}
+.form_control{
+    display: flex;
+    flex-direction: column;
+}
+label{
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+input,textarea,select{
+    padding: 6px 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+input:focus{
+    outline-color: red;
+}
+ textarea:focus{
+    outline-color: red;
+}
+.button_container{
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+  
+}
+button{
+    border:transparent solid 1px;
+    padding: 5px 10px;
+    background-color: rgb(187, 13, 13);
+    border-radius: 10px;
+    border: 1px solid black;
+    align-items: center;
+    /* height: 25px;
+    width: 70px; */
+    color: wheat;
+    transition: 0.3s ease-in;
+}
+button:hover{
+background-color: white;
+color: black;
+border: 1px solid red;
+transition:0.3s ease-out;
+cursor: pointer;
+
+}
+.textarea_controler {
+    display: grid;
+    grid-column: 1/span 2;
+
+}
+.textarea_controler textarea{
+    width: 100%;
+}
+@media (max-width:460px)
+{
+    .textarea_controler {
+        display: grid;
+        grid-column: 1/span 1;
+
+}
+}

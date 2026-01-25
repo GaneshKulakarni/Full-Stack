@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        nav {
+            background-color: black;
+            color: white;
+            height: 66px;
+        }
+
+        li {
+            display: inline;
+            list-style: none;
+            padding: 0 10px;
+        }
+
+        ul {
+            padding: 25px;
+        }
+
+        .fir img {
+            height: 30px;
+            width: 30px;
+            margin-right: 10px;
+            vertical-align: middle;
+            border-radius: 50%;
+        }
+
+        .box {
+            background-color: powderblue;
+            height: 80vh;
+            width: 100%;
+        }
+
+        .box2 {
+            background-color: rgb(102, 110, 212);
+            height: 80vh;
+            width: 100%;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 450px 450px;/* Two equal columns */
+            grid-gap: 440px; /* Space between the two columns */
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li class="fir"><img src="profile.png" alt="Profile Image">Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+    </nav>
+    
+    <div class="container">
+        <div class="box">
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consequuntur velit in dolores dignissimos placeat ea tenetur voluptates amet harum eum vel animi magnam deserunt id mollitia, dolorum dolorem culpa libero voluptas. Modi, suscipit enim tempora excepturi veniam distinctio delectus.
+        </div>
+        <div class="box2">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias est veritatis quibusdam magni animi dolore libero, maiores minus deserunt dolorum voluptatem ducimus aspernatur ipsum deleniti, facilis repellendus consequatur. Aut reprehenderit vitae nam officiis doloremque nisi sequi nostrum corrupti quaerat facere necessitatibus, rerum dicta perspiciatis obcaecati quisquam aliquid saepe esse debitis. Expedita officia doloribus ut dolor consequuntur.
+        </div>
+    </div>
+</body>
+
+</html>

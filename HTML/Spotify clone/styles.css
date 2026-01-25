@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+Bhai+2:wght@400..800&family=Fontdiner+Swanky&family=Galindo&family=Host+Grotesk:ital,wght@0,300..800;1,300..800&family=Jaro:opsz@6..72&family=Jersey+10&family=Oxanium:wght@200..800&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+nav{
+    font-family: "Rubik", sans-serif;
+    
+}
+nav ul{
+    height: 47px;
+    align-items: center;
+    display: flex;
+    list-style-type: none;
+    background-color: black;
+    color: rgb(49, 218, 49);
+}
+nav ul li{
+    padding:0 6px;
+}
+.brand img{
+    padding: 0 8px;
+}
+.brand{
+    display: flex;
+    align-items: center;
+    font-weight: bolder;
+    font-size: 1.1rem;
+}
+.container{
+    min-height: 72vh;
+    color:white;
+    display: flex;
+    margin: 23px auto;
+    width: 70%;
+    background-color: black;
+    border-radius: 6px;
+    background-image: url("spotifybg.jpg");
+    background-size: contain;
+}
+.bottom{
+    position: sticky;
+    height: 100px;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: black;
+    bottom: "0";
+    color: white;
+}
+.icons{
+    margin-top: 19px;
+    cursor: pointer;
+}
+.icons i{
+    padding: 0 5px;
+}
+#myProgessBar{
+    cursor: pointer;
+    width: 78vw;
+
+}
+.SongsItemContainer{
+    margin-top: 35px;
+}
+.SongItem{
+    height: 30px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 15px;
+    background-color: #fff;
+    width:35vw;
+    color: black;
+    margin: 12px;
+    align-items: center;
+}
+.SongItem img{
+    width: 30px;
+    margin: 0 23px;
+    border-radius: 34px;
+
+}
+.timestamp{
+    margin: 0 23px;
+    /* padding: 0 15px; */
+}
+.timestamp i{
+    cursor: pointer;
+}
+.songinfo{
+    position: absolute;
+    left: 11vw;
+    
+    
+}
+.songinfo img{
+ opacity: 0;
+ transition: opacity 0.4s ease-in;
+}

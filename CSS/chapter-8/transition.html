@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+
+
+        }
+
+        .container {
+            background-color: rgba(0, 217, 255, 0.288);
+            height: 1000vh;
+            margin: 0px;
+            padding: 0px;
+
+        }
+
+
+        .box {
+            border: 3px solid rgb(204, 74, 22);
+            transform: translate(34px, 40px);
+            transform-origin: center;
+            display: inline-block;
+            /* transform: skew(4deg , 3deg);   */
+            transform: rotateY(17deg);
+
+        }
+
+        img {
+            width: 350px;
+            transition-property: width;
+            transition-duration: 1s;
+            transition-timing-function: ease-in;
+            transition-delay: 1s;
+        }
+
+        img:hover {
+            width: 56px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box">
+
+            <img id="myimg" src="img.jpg" alt="IMAGE">
+            <button id="btn">Toggle</button>
+        </div>
+    </div>
+
+</body>
+<script>
+    myimag.style.width = '350px';
+    btn.addEventListener("click", () => {
+        if (myimag, style, width == '650px') {
+            myimag.style.width = '350px';
+        }
+        else if (myimag, style, width == '350px'){
+            myimag, style, width == '650px'
+        }
+        })
+
+
+</script>
+
+</html>

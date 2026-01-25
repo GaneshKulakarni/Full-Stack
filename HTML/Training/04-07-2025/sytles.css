@@ -1,0 +1,12 @@
+*{
+    margin: 0;padding: 0;
+}
+.all{
+    width: 30vw;
+    margin-top:10px ;
+}
+.container{
+    display:inline-flex;
+    gap: 10px;
+
+}

@@ -1,0 +1,43 @@
+Here's a list of the built-in methods and properties used in your Spotify clone project:
+
+### Audio Element Methods
+1. `play()` - Starts or resumes audio playback
+2. `pause()` - Pauses audio playback
+3. `load()` - Reloads the audio element with the current source
+
+### Audio Element Properties
+1. `currentTime` - Gets/sets the current playback position in seconds
+2. `duration` - Returns the total length of the audio in seconds
+3. `paused` - Returns true if audio is paused, false if playing
+4. `src` - Gets/sets the audio source URL
+
+### DOM Methods
+1. `document.getElementById()` - Gets an element by its ID
+2. `document.getElementsByClassName()` - Gets elements by class name
+3. `document.getElementsByTagName()` - Gets elements by tag name
+4. `document.querySelector()` - Gets the first element matching a CSS selector
+5. `element.addEventListener()` - Attaches an event handler to an element
+6. `Array.from()` - Converts an array-like object to a true array
+7. `parseInt()` - Converts a string to an integer
+8. `toString()` - Converts a number to a string
+
+### DOM Element Properties
+1. `classList.add()` - Adds a class to an element
+2. `classList.remove()` - Removes a class from an element
+3. `innerHTML` - Gets/sets the HTML content of an element
+4. `innerText` - Gets/sets the text content of an element
+5. `style.opacity` - Gets/sets the opacity CSS property
+6. `style.display` - Gets/sets the display CSS property
+7. `src` - Gets/sets the source attribute (for img/audio)
+8. `value` - Gets/sets the value attribute (for input elements)
+
+### Event Types Used
+1. `click` - Triggered when an element is clicked
+2. `timeupdate` - Triggered when the current playback position changes
+3. `change` - Triggered when an input value changes
+
+### Console Methods
+1. `console.log()` - Outputs a message to the console
+2. `console.error()` - Outputs an error message to the console
+
+These built-in methods and properties are provided by JavaScript and the browser's DOM API, allowing you to control audio playback, manipulate the DOM, and respond to user interactions in your Spotify clone.

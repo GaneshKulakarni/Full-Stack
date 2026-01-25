@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leaderboard - QuizMaster</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <h1>QuizMaster</h1>
+            </div>
+            <div class="theme-toggle">
+                <input type="checkbox" id="theme-switch" class="theme-switch">
+                <label for="theme-switch" class="theme-switch-label">
+                    <span class="theme-switch-icon"></span>
+                </label>
+            </div>
+        </header>
+
+        <main>
+            <section class="leaderboard-container">
+                <button class="back-btn">
+                    <span class="back-icon">←</span> Back to Home
+                </button>
+                
+                <div class="leaderboard-header">
+                    <h2>Leaderboard</h2>
+                    <p>Top scores across all quizzes</p>
+                </div>
+
+                <div class="leaderboard-filters">
+                    <select id="domainFilter" class="filter-select">
+                        <option value="">All Domains</option>
+                        <!-- Domain options will be inserted here -->
+                    </select>
+                    <select id="topicFilter" class="filter-select">
+                        <option value="">All Topics</option>
+                        <!-- Topic options will be inserted here -->
+                    </select>
+                    <select id="difficultyFilter" class="filter-select">
+                        <option value="">All Difficulties</option>
+                        <!-- Difficulty options will be inserted here -->
+                    </select>
+                </div>
+
+                <table class="leaderboard-table">
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Name</th>
+                            <th>Score</th>
+                            <th>Time</th>
+                            <th>Topic</th>
+                            <th>Difficulty</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Leaderboard entries will be inserted here -->
+                    </tbody>
+                </table>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2023 QuizMaster. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="js/script.js" type="module"></script>
+</body>
+</html>

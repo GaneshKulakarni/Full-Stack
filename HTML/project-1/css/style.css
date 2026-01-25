@@ -1,0 +1,133 @@
+/* Reset some default styles */
+body, h1, h2, h3, p, ul, li {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+/* Body styles */
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('/img/bg.png'); /* Set background image */
+    background-size: cover;
+    color: #e7dddd;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Ensure body takes at least full height */
+}
+
+/* Header styles */
+header {
+    display: flex;
+    justify-content: start; /* Center the logo and menu */
+    align-items: start;
+    padding: 20px;
+    background-color: transparent; /* Make background transparent */
+}
+
+.logo {
+    flex: 1; /* Allow the logo to take available space */
+    text-align: start; /* Center logo within the flex item */
+}
+
+.logo img {
+    height: 50px; /* Adjust logo size */
+}
+
+ul {
+    display: flex;
+    gap: 20px; /* Space between menu items */
+}
+
+ul li {
+    flex: 1; /* Distribute space equally for menu items */
+    text-align: center; /* Center text within each menu item */
+}
+
+ul li a {
+    color: rgb(238, 236, 236); /* White text for links */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+ul li a:hover {
+    color: #e60e0e; /* Pink on hover */
+}
+
+/* Main styles */
+main {
+    padding: 20px;
+    flex: 1; /* Allow main to take available space */
+}
+
+/* Hero section styles */
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: rgba(22, 1, 1, 0); /* Semi-transparent background */
+    border-radius: 10px;
+    margin: 20px;
+}
+
+.hero img {
+    max-width: 30%; /* Responsive logo */
+    height: auto;
+}
+
+input {
+    padding: 10px;
+    width: 300px; /* Input width */
+    border: 2px solid #e63946; /* Red border */
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+input::placeholder {
+    color: #1d1919; /* Placeholder color */
+}
+
+/* Info section styles */
+.info {
+    padding: 20px;
+    margin: 20px;
+    background-color: rgba(243, 220, 220, 0); /* Light background */
+    border-radius: 10px;
+}
+
+.info h2 {
+    margin-bottom: 15px; /* Space below heading */
+    text-align: center; /* Center the heading */
+}
+
+.info ul {
+    display: flex;
+    flex-wrap: wrap; /* Allow wrapping to the next line */
+    justify-content: space-around; /* Space out items */
+}
+
+.info li {
+    background-color: #fcf0f000; /* Box background */
+    border: 1px solid #e63946; /* Red border */
+    border-radius: 10px;
+    padding: 20px;
+    margin: 10px;
+    width: 200px; /* Fixed width for boxes */
+    box-shadow: 0 4px 8px rgb(226, 21, 21); /* Shadow effect */
+    transition: transform 0.3s ease; /* Transition for hover effect */
+}
+
+.info li:hover {
+    transform: translateY(-5px); /* Lift effect on hover */
+}
+
+.info h3 {
+    margin-bottom: 10px; /* Space below subheading */
+}
+
+/* Footer styles */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #e70a1c; /* Red background */
+    color: rgb(236, 236, 236); /* White text */
+}

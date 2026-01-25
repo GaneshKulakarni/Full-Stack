@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex</title>
+    <style>
+        .container{
+            display: flex;
+            flex-direction: row;
+            /* flex-direction: column; */
+            flex-wrap: wrap;
+            /* flex-wrap: wrap-reverse; */
+            justify-content: flex-start;
+            background-color: aqua;
+            height: 150vh;
+            align-items:center;
+            /* align-content: center; */
+            flex-shrink: 3;
+        }
+        .box1{
+            background-color: orange;
+            height: 330px;
+            width: 330px;
+            border: 2px solid black;
+            /* order: 3; */
+        }
+        .box2{
+            background-color: rgba(111, 0, 255, 0.616);
+            height: 330px;
+            width: 330px;
+            border: 2px solid black;
+            /* flex-grow: 1;  it only workes when the width of an container not deined */
+
+        }
+        .box3{
+            background-color: rgba(119, 0, 255, 0.699);
+            height: 330px;
+            width: 330px;
+            border: 2px solid black;
+            order: 1;
+            /* align-self: flex-start;    it will set the psition of the specific containe oly */
+            /* flex-grow: 1; */
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box1"><img src="umb.png" alt="" ></div>
+        <div class="box2"><img src="dev .jpg" alt="" width="330px" height="330px"></div>
+        <div class="box2">Box2b</div>
+        <div class="box2"><img src="anlayst.jpg" alt="" width="330px" height="330px"></div>
+        <div class="box2">Box2d</div>
+        <div class="box3">box3</div>
+    </div>
+    
+</body>
+</html>

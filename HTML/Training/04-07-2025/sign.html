@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Basic Sign In</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 15px;
+        }
+        
+        .social-link {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            text-decoration: none;
+            color: inherit;
+        }
+        
+        .fa-youtube {
+            color: red;
+            font-size: 25px;
+        }
+
+        .fa-github {
+            font-size: 25px;
+        }
+
+        .fa-linkedin {
+            color: rgb(23, 122, 214);
+            font-size: 25px;
+        }
+
+        .social-text {
+            font-size: 12px;
+            color: black;
+        }
+        
+        .container {
+            display: flex;
+            justify-content: center;
+            margin-top: 15px;
+        }
+        
+        body {
+            font-family: Arial; 
+            margin: 0; 
+            padding: 20px;
+        }
+        
+        form {
+            max-width: 300px; 
+            margin: 0 auto; 
+            border: 1px solid #ccc; 
+            padding: 20px;
+        }
+        
+        .form-group {
+            margin-bottom: 15px;
+        }
+        
+        label {
+            display: block; 
+            margin-bottom: 5px;
+        }
+        
+        input {
+            width: 100%; 
+            padding: 8px; 
+            box-sizing: border-box;
+        }
+        
+        button {
+            width: 100%; 
+            padding: 10px; 
+            background: #4CAF50; 
+            color: white; 
+            border: none;
+        }
+        
+        h2 {
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Sign In</h2>
+    <form>
+        <div class="form-group">
+            <label>Username:</label>
+            <input type="text">
+        </div>
+        <div class="form-group">
+            <label>Password:</label>
+            <input type="password">
+        </div>
+        <button type="submit">Sign In</button>
+
+        <div class="container">
+            <div class="social-icons">
+                <a href="https://www.youtube.com" class="social-link">
+                    <i class="fa-brands fa-youtube"></i>
+                    <span class="social-text">YouTube</span>
+                </a>
+                <a href="https://github.com" class="social-link">
+                    <i class="fa-brands fa-github"></i>
+                    <span class="social-text">GitHub</span>
+                </a>
+                <a href="https://in.linkedin.com" class="social-link">
+                    <i class="fa-brands fa-linkedin"></i>
+                    <span class="social-text">LinkedIn</span>
+                </a>
+            </div>
+        </div>
+    </form>
+</body>
+</html>

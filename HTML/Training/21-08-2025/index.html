@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Change Paragraph Background</title>
+    <style>
+        p {
+            padding: 10px;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <p>This is paragraph 1.</p>
+    <p>This is paragraph 2.</p>
+    <p>This is paragraph 3.</p>
+    <button onclick="changeBgColor()">Change Background Color</button>
+
+    <script>
+        function changeBgColor() {
+            const paragraphs = document.querySelectorAll('p');
+            paragraphs.forEach(function(p) {
+                p.style.backgroundColor = 'lightblue';
+            });
+        }
+    </script>
+</body>
+</html>   

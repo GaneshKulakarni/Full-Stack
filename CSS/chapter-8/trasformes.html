@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transformes</title>
+    <style>
+        .container {
+            background-color: red;
+            height: 40vh;
+        }
+
+        .box {
+            border: 3px solid black;
+            transform: translate(34px, 40px);
+            /* rotate(0.25turn); */
+            /* transform: rotate(45deg); */
+            /* transform-origin: center; */
+            transform-origin: 0px;
+            transform: scale(2,4);
+            /* for rotation of the line in the cobainer in X and Y directions we use SKEW */
+            transform: skew(4deg , 3deg);  
+            
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque magni accusamus saepe sunt placeat dolorem
+            corrupti nostrum unde
+        </div>
+    </div>
+
+
+</body>
+
+</html>

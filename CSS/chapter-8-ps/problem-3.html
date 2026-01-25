@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progress Bar</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .progress{
+            background-color: red;
+            height: 3px;
+            animation: load 1s ease-in-out  1 ;
+        }
+        header{
+            background-color: black;
+            height: 120px
+        }
+        main{
+            background-color: powderblue;
+            height: 900px;
+        }
+        @keyframes load{
+            0%{
+                width: 0vw;
+            }
+            50%{
+                width: 90vw;
+            }
+            100%{
+                width: 100vw;
+            }
+        }
+        @keyframes load{
+            0%{
+                width: 0vw;
+            }
+            50%{
+                width: 90vw;
+            }
+            100%{
+                width: 100vw;
+            }
+        }
+        @keyframes rotate{
+            0%{
+                transform: rotate(0deg);
+            }
+           
+            100%{
+               transform: rotate(360deg);
+            }
+        }
+        img{
+            animation: rotate .5s ease-in infinite;
+        }
+    </style>
+</head>
+<body>
+    <div class="progress"></div>
+    <header>
+       
+    </header>
+    <main>
+        <img src="recycle.png" alt="" width="232px" height="140px">
+    </main>
+</body>
+</html>

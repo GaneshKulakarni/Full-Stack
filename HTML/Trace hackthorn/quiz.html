@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - QuizMaster</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <h1>QuizMaster</h1>
+            </div>
+            <div class="theme-toggle">
+                <input type="checkbox" id="theme-switch" class="theme-switch">
+                <label for="theme-switch" class="theme-switch-label">
+                    <span class="theme-switch-icon"></span>
+                </label>
+            </div>
+        </header>
+
+        <main>
+            <section class="quiz-container">
+                <div class="quiz-header">
+                    <div class="quiz-info">
+                        <h3>Quiz Topic</h3>
+                        <div class="quiz-progress">Question 1 of 15</div>
+                    </div>
+                    <div class="timer-container">
+                        <div class="timer-text">10</div>
+                        <div class="timer-bar-container">
+                            <div class="timer-bar"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="question-container">
+                    <!-- Question text will be inserted here -->
+                </div>
+
+                <div class="options-container">
+                    <!-- Options will be inserted here -->
+                </div>
+
+                <div class="quiz-footer">
+                    <button class="submit-btn" disabled>Submit Answer</button>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2023 QuizMaster. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <!-- Modal for entering name before starting quiz -->
+    <div class="modal" id="nameModal">
+        <div class="modal-content">
+            <h3>Enter Your Name</h3>
+            <input type="text" id="playerName" placeholder="Your Name" maxlength="20">
+            <button id="startQuizBtn">Start Quiz</button>
+        </div>
+    </div>
+
+    <script src="js/script.js" type="module"></script>
+</body>
+</html>

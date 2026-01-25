@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        nav {
+            background-color: black;
+            color: white;
+            height: 66px;
+
+        }
+
+        li {
+            display: inline;
+            list-style: none;
+            padding: 0 10px;
+        }
+
+        ul {
+            padding: 25px;
+        }
+
+        .fir img {
+            height: 30px;
+            width: 30px;
+            margin-right: 10px;
+            vertical-align: middle;
+            border-radius: 50%;
+        }
+
+        .container img {
+            height: 50vh;
+            width: 100%;
+        }
+        .profiles img{
+            height: 250px;
+            width: 290px;
+            border-radius: 30px;
+           
+        }
+        .profiles{
+            display: flex;
+            justify-content: space-evenly ;
+
+        }
+
+    </style>
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li class="fir"><img src="profile.png" alt="Profile Image">Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+    </nav>
+    <main>
+        <div class="container">
+            <img src="chess.png" alt="background-Image">
+        </div>
+       
+        <div class="profiles">
+            <img src="vishi.jpg" alt="vishi Anand">
+            <img src="vidit.jpg" alt="Vidit Gujarati">
+            <img src="gukesh.jpg" alt="Gukesh">
+        </div>
+
+</body>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <form onsubmit="return ValidatePassword()">
+        <label for="password">Password</label>
+        <input type="password" id="pass1" placeholder="Enter the password"><br>
+        <label for="password">Confirm <br> password </label>
+        <input type="password" id="pass2" placeholder="Re enter the password"><br>
+        <button type="submit" >Submit</button>
+    </form>
+    <script>
+        function ValidatePassword(){
+        const original1 =document.getElementById("pass1").value
+        const original2 =document.getElementById("pass2").value
+        if(original1==original2){
+            alert("Registration Succesfull");
+            return true;
+        }
+        else{
+            alert("Registration Unsuccesfull");
+            return false;
+        }
+    }
+        </script>
+    
+</body>
+</html>

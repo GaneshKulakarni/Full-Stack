@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let  n = parseInt(prompt("enter the number of tablets"))
+        let price = 0
+        for(let i=1;i<n+1;i++){
+            let p = parseInt(prompt(`enter the price of tablet ${i}`))
+            price+=p
+        }
+        if (price>1000){
+            console.log("Total Bill",price)
+            console.log("Discount",(price*20)/100);
+            console.log("Amount To Be Paid",price-(price*20)/100)
+        }
+        else{
+             console.log("Total Bill",price)
+            console.log("Discount",(price*10)/100);
+            console.log("Amount To Be Paid",price-(price*10)/100)
+        }
+    </script>
+</body>

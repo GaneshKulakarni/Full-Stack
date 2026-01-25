@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Basic Query Selector Functions</title>
+    <style>
+        .item {
+            padding: 10px;
+            margin: 5px;
+            border: 1px solid #ccc;
+        }
+        .highlight {
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <button onclick="highlightFirst()">Highlight First</button>
+        <button onclick="highlightAll()">Highlight All</button>
+        <button onclick="resetAll()">Reset</button>
+        
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+    </div>
+
+    <script>
+        // Highlight first item
+        function highlightFirst() {
+            document.querySelector('.item').classList.add('highlight');
+        }
+
+        // Highlight all items
+        function highlightAll() {
+            document.querySelectorAll('.item').forEach(item => {
+                item.classList.add('highlight');
+            });
+        }
+
+        // Reset all items
+        function resetAll() {
+            document.querySelectorAll('.item').forEach(item => {
+                item.classList.remove('highlight');
+            });
+        }
+    </script>
+</body>
+</html>

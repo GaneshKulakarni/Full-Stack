@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animations</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .container{
+            background-color: aqua;
+            width: 100vw;
+            height: 100vh;
+        }
+        .box{
+            background-color: rgba(255, 0, 0, 0.678);
+            color: white;
+            width: 300px;
+            height: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            animation-name: widthAnimate;
+            animation-duration: 3s;
+            animation-iteration-count: 3;
+            /* animation-direction: reverse; */
+            animation-direction: alternate-reverse;
+            animation-timing-function: ease-in-out;
+        }
+        @keyframes widthAnimate
+        {
+            from{
+                width:300px;
+                height: 300px;
+            }
+            to{
+                width: 100vw;
+                height:100vh;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">This is me Ganesh</div>
+    </div>
+    
+</body>
+</html>

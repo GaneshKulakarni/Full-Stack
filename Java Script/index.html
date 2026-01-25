@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            border: 2px solid green;
+            height: 600px;
+            width: 200px;
+            padding: 30px;
+        }
+
+        .box {
+            height: 30px;
+            /* -webki-column-rule-width: 0capth; */
+            width: 30px;
+            border: 2px solid black;
+            padding: 10px 10%;
+            margin-top: 6px;
+            margin-top: 30px;
+            margin-bottom: 16px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box">Box1</div>
+        <div class="box">Box2</div>
+        <div class="box">Box3</div>
+        <div class="box">Box4</div>
+        <div class="box">Box5</div>
+       
+    </div>
+
+</body>
+<script>
+
+let cont = document.body.childNodes[1]
+// undefined
+
+ cont.lastElementChild
+// <div class=​"box">​Box5​</div>​
+
+ cont.lastElementChild.style.color="red"
+// 'red'
+
+// cont.lastElementChild.style.backgroundcolor="red"
+// 'red'
+
+// cont.lastElementChild.style.backgroundcolor="none"
+// 'none'
+
+// cont.lastElementChild.style.backgroundColor="white"
+// 'white'
+
+//cont.firstElementChildElementChild.style.backgroundColor="powderblue"
+
+// cont.firstElementChild.style.backgroundColor="powderblue"
+
+// cont.firstElementChild.style.backgroundColor="powderblue"
+// 'powderblue'
+
+// cont.firstElementChild.style.color="white"
+// 'white'
+
+
+
+// document.body.firstElementChild
+// <div class=​"container">​…​</div>​
+// document.body.firstElementChild.children
+ //HTMLCollection(5) [div.box, div.box, div.box, div.box, div.box]
+// document.body.firstElementChild.childNodes
+// NodeList(11) [text, div.box, text, div.box, text, div.box, text, div.box, text, div.box, text]
+// document.body.firstElementChild.children[2]
+// <div class=​"box">​Box3​</div>​
+// document.body.firstElementChild.children[2].nextElementSibling
+// <div class=​"box">​Box4​</div>​
+// document.body.firstElementChild.children[2].previousElementSibling
+// <div class=​"box">​Box2​</div>​
+// document.body.firstElementChild.children[2].parentElement
+// <div class=​"container">​…​</div>​
+</script>
+
+</html>

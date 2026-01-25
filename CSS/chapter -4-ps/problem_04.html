@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table, Kind Of Box</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav {
+            margin: 0px;
+            height: 55px;
+            background-color: black;
+            text-align: start;
+            color: rgb(223, 228, 233);
+
+        }
+        .nav ul li a{
+            color: white;
+            text-decoration: none;
+
+        }
+        .nav ul li {
+           display: inline-block;
+           margin: 25px 14px;
+           font-size: 20px;
+        }
+
+        .right {
+            font-style: italic;
+            background-color: red;
+            display: inline-block;
+            width: 50%;
+            height: 90vh;
+        }
+
+        .left {
+            font-style: italic;
+            background-color: rgb(0, 255, 21);
+            display: inline-block;
+            width: 50%;
+            height: 90vh;
+            /* display: none */
+            visibility: hidden;
+        }
+
+        .center {
+            background-color: black;
+            color: white;
+            text-align: center;
+
+        }
+    
+        
+    </style>
+</head>
+
+<body>
+    <!-- difference between display:none and visibility:hiddne -->
+    <div class="nav">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </div>
+    <div class="left">
+        Insert(k): Keep probing until an empty slot is found. Once an empty slot is found, insert k.
+        Search(k): Keep probing until the slot’s key doesn’t become equal to k or an empty slot is reached.
+        Delete(k): Delete operation is interesting. If we simply delete a key, then the search may fail. So slots of
+        deleted keys are marked specially as “deleted”.
+        The insert can insert an item in a deleted slot, but the search doesn’t stop at a deleted slot</body></div><div class="right">Insert(k): Keep probing until an empty slot is found. Once an empty slot is found, insert k.
+        Search(k): Keep probing until the slot’s key doesn’t become equal to k or an empty slot is reached.
+        Delete(k): Delete operation is interesting. If we simply delete a key, then the search may fail. So slots of
+        deleted keys are marked specially as “deleted”.
+        The insert can insert an item in a deleted slot, but the search doesn’t stop at a deleted slot. </div>
+    <footer>
+        <p class="center">CopyRight &copy; Practice Set -4 All Rights Reserved</p>
+    </footer>
+</body>
+
+</html>

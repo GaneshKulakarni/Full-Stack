@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bulb On/Off Example</title>
+    <style>
+        body { text-align: center; margin-top: 50px; transition: background 0.3s; }
+        img { width: 150px; }
+        button { margin: 10px; padding: 10px 20px; font-size: 16px; }
+    </style>
+</head>
+<body>
+    <h2>Bulb On/Off Example</h2>
+    <img id="bulb" src="https://www.w3schools.com/js/pic_bulboff.gif" alt="Bulb">
+    <br>
+    <button onclick="turnOn()">ON</button>
+    <button onclick="turnOff()">OFF</button>
+
+    <script>
+        function turnOn() {
+            document.getElementById('bulb').src = "https://www.w3schools.com/js/pic_bulbon.gif";
+            document.body.style.background = "#fffacd"; // light yellow
+        }
+        function turnOff() {
+            document.getElementById('bulb').src = "https://www.w3schools.com/js/pic_bulboff.gif";
+            document.body.style.background = "#222"; // dark background
+        }
+    </script>
+</body>
+</html>

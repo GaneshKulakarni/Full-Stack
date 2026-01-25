@@ -1,0 +1,21 @@
+.container{
+    height: 80vh;/* chnaged */
+    border: 2px solid black;
+   display: flex;
+   flex-direction: column; /* chnaged */
+   /* /flex-direction:row-reverse;/  */
+   gap: 30px;
+   background-color: rgb(255, 145, 0);/* chnaged */
+}
+.box{
+    height: 150px; /* chnaged */
+    width: 100px;
+    border: 2px solid rgb(180, 21, 21);  /* chnaged */
+    display: flex;
+    flex-direction: column;   /* chnaged */
+    /* text-align: center; */
+    /* justify-content: center; */
+    color: white;
+    background-color:rgba(85, 194, 165, 0.95);
+    border-radius: 5px;
+}

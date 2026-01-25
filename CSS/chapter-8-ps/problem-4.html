@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progress Bar with Sliding Images</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .progress {
+            background-color: red;
+            height: 3px;
+            animation: load 1s ease-in-out 1;
+        }
+
+        header {
+            background-color: black;
+            height: 120px;
+        }
+
+        main {
+            background-color: powderblue;
+            height: 900px;
+        }
+
+        /* Keyframes for progress bar */
+        @keyframes load {
+            0% { width: 0vw; }
+            50% { width: 90vw; }
+            100% { width: 100vw; }
+        }
+
+        /* Slider animations */
+        @keyframes slideLeft {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-100%); }
+        }
+
+        @keyframes slideRight {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-30%); }
+        }
+
+        /* Slider container */
+        .slider {
+            display: flex;
+            overflow: hidden;
+            width: 100vw;
+            height: 600px;
+            /* position: relative; */
+            background-color: #fff;
+            margin: auto;
+        }
+
+        /* Images inside slider */
+        .slider img {
+            width: 100vw;
+            height: auto;
+            animation: slideLeft 5s ease-in-out infinite;
+        }
+
+        .slider img.img2 {
+            animation: slideRight 5s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body>
+    <div class="progress"></div>
+    <header>
+        <!-- Header content -->
+    </header>
+    <main>
+        <div class="slider">
+            <img class="img1" src="trees.jpg" alt="Trees" height="600px">
+            <img class="img2" src="eiffel.jpg" alt="Eiffel" height="600px">
+        </div>
+    </main>
+</body>
+</html>

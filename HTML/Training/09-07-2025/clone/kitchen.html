@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Home & Kitchen - Shop Clone</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f6f6f6; }
+    .navbar {
+      background: #2874f0;
+      color: #fff;
+      padding: 1rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .navbar .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      letter-spacing: 1px;
+      text-decoration: none;
+      color: #fff;
+    }
+    .navbar .nav-links {
+      display: flex;
+      gap: 2rem;
+    }
+    .navbar .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      padding: 0.5rem 1rem;
+      border-radius: 4px;
+      transition: background 0.2s;
+    }
+    .navbar .nav-links a:hover {
+      background: #1565c0;
+    }
+    .items {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+      margin: 3rem 0;
+    }
+    .item-card {
+      background: #fff;
+      padding: 1.5rem 2rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+      text-align: center;
+      width: 220px;
+    }
+    .item-card img {
+      width: 100px;
+      height: 100px;
+      object-fit: contain;
+      margin-bottom: 1rem;
+    }
+    .item-card .item-name {
+      font-weight: bold;
+      margin-bottom: 0.5rem;
+    }
+    .item-card .item-price {
+      color: #ff9800;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <a href="home.html" class="logo">ShopClone</a>
+    <div class="nav-links">
+      <a href="electronics.html">Electronics</a>
+      <a href="fashion.html">Fashion</a>
+      <a href="home-kitchen.html">Home & Kitchen</a>
+      <a href="grocery.html">Grocery</a>
+      <a href="toys.html">Toys</a>
+    </div>
+  </nav>
+  <h2 style="text-align:center; margin-top:2rem;">Home & Kitchen</h2>
+  <div class="items">
+    <div class="item-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png" alt="Mixer">
+      <div class="item-name">Mixer Grinder</div>
+      <div class="item-price">₹2,499</div>
+    </div>
+    <div class="item-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/1046/1046857.png" alt="Cookware">
+      <div class="item-name">Cookware Set</div>
+      <div class="item-price">₹1,299</div>
+    </div>
+    <div class="item-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/2921/2921820.png" alt="Vacuum Cleaner">
+      <div class="item-name">Vacuum Cleaner</div>
+      <div class="item-price">₹3,999</div>
+    </div>
+  </div>
+</body>
+</html>

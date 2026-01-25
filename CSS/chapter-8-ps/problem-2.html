@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progress Bar with Transitions</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            /* box-sizing: border-box; */
+        }
+        .progress {
+            background-color: red;
+            height: 3px;
+            width: 0;
+            transition: width 1s ease-in-out;
+        }
+        body.loading .progress {
+            width: 100vw;
+        }
+        header {
+            background-color: black;
+            height: 120px;
+        }
+        main {
+            background-color: powderblue;
+            height: 900px;
+        }
+    </style>
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            document.body.classList.add("loading");
+        });
+    </script>
+</head>
+<body>
+    <div class="progress"></div>
+    <header>
+        <!-- Header content -->
+    </header>
+    <main>
+        <!-- Main content -->
+    </main>
+</body>
+</html>

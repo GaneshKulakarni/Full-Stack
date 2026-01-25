@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Forms</title>
+</head>
+
+<body>
+    <h>Forms in HTML</h>
+
+    <form action="/submit.php">
+        <div>
+            <lable for="name">Name</lable>
+            <input id="name" type="text" placeholder="Enter Name" required>
+        </div>
+        <div>
+            <lable for="ph">Phone</lable>
+            <input id="ph" type="tel" placeholder="Enter phone" required>
+
+        </div>
+        <div>
+            <lable for="email">Email</lable>
+            <input id="email" type="email" placeholder="Enter email" required>
+        </div>
+        <div>
+            <lable for="password">Password</lable>
+            <input id="password" type="password" placeholder="Enter Password" required>
+        </div>
+        <div>
+            <label for="dob">Date of Birth</label>
+            <input id="dob" type="date" required>
+        </div>
+        <div>
+            <lable for="gender">Gender</lable>
+            <select id="gender" required>
+                <option value="" disabled selected>Select Gender</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="other">Other</option>
+            </select>
+        </div>
+        <div>
+            <p>Subscription Plan</p>
+            <input id="basic" type="radio" name="subscription" value="basic">
+            <lable for="basic">Basic</lable>
+            <input id="premium" type="radio" name="subscription" value="premium">
+            <lable for="premium">Premium</lable>
+            <input id="vip" type="radio" name="subscription" value="vip">
+            <lable for="vip">Vip</lable>
+
+        </div>
+        <div>
+            <input id="terms" type="checkbox" required>
+            <label for="terms">I agree terms and conditions</label>
+        </div>
+        <div>
+            <lable for="comments">Comments</lable>
+            <textarea id="commenets" placeholder="Enter your comments " rows="5"></textarea>
+        </div>
+        <div>
+            <button type="submit">Submit</button>
+        </div>
+    </form>
+</body>
+
+</html>

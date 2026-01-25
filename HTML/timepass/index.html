@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>esha agency</title>
+    <style>
+        body {
+            margin: 0px;
+            background-color: rgb(37, 120, 148);
+        }
+
+        main {
+            margin-left: 20px;
+            margin-right: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 30px;
+            color: black;
+        }
+
+        p {
+            text-align: center;
+            font-size: 15px;
+        }
+
+        .logo span {
+            color: rgb(61, 206, 211);
+        }
+
+        .navbar ul {
+            list-style-type: none;
+            padding: none;
+            margin: none;
+            /* background-color: rgb(174, 168, 168); */
+            overflow: hidden;
+        }
+
+        .navbar a {
+            text-decoration: none;
+            /* color: white; */
+            padding: 15px;
+            color: black;
+            border-radius: 14px;
+            font-weight: 600;
+            font-family:Arial, Helvetica, sans-serif;
+            display: block;
+            text-align: center;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgb(243, 240, 240);
+            font-size: large;
+        }
+
+        .corner-button {
+            background-color: rgb(14, 109, 218);
+            color: white;
+            margin-right: 5px;
+            padding: 20px;
+            border-radius: 26px;
+            font-weight: 600;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+
+
+        }
+
+        .corner-button:hover {
+            background-color: #f1f3f3;
+            color: rgb(25, 126, 184);
+            border :4px solid rgb(45, 156, 219);
+        }
+
+        .navbar a:hover {
+            background-color: #f1f3f3;
+            padding: 6px;
+            color: rgb(25, 126, 184);
+            border :4px solid rgb(45, 156, 219)
+            }
+
+        .navbar li {
+            float: left;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <span>
+                <ul>
+                    <li><a href="ESHA Agency ">ESHA Agency </a></li>
+                    <li><a href="Home">Home</a></li>
+                    <li><a href="Services">Services</a></li>
+                    <li><a href="About">About</a></li>
+                    <li><a href="calculators">Calculators</a></li>
+                    <li><a href="contact">Contact</a></li><br>
+                </ul>
+            </span>
+
+            <span>
+                <div class=""><button class="corner-button" onclick="handleClick()">Get Started</button></div>
+            </span>
+        </nav>
+            
+            <main>
+                <h1 class="logo">ESHA<span>AGENCY</span></h1>
+                <h1>India's Premier Digital Marketring Agency</h1>
+                <P>Empowering Indian businesses with Google Ads, Social Media Marketing, Content Creation, and
+                    Influencer Partnerships. From Mumbai startups to Bangalore enterprises - we speak your language.</P>
+            </main>
+        
+    </header>
+</body>
+
+</html>

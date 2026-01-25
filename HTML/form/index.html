@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <style>
+        div{
+            margin-bottom: 25px;
+            font-size: large;
+            margin-left: 20px;
+            margin-right: 20px;
+            font-weight :700 ;
+            
+        }
+        main{
+            background: rgb(238, 100, 123);
+            width:max-content;
+            margin-left: 30%;
+            height:730px;
+        
+        }
+        h1{
+            display: flex;
+           justify-content: center;
+        }
+        .button{
+            display: flex;
+            justify-content: center;
+            margin-bottom: 15px;
+        }
+    </style>
+
+</head>
+
+<body>
+    
+        <main class="">
+            <h1>Student Registration Form</h1>
+            <div >
+                <label>Roll No:</label>
+                <input type="text">
+            </div>
+            <div>
+                <label for="name">Name:</label>
+                <span><input type="text" placeholder="First Name">- <input type="text" placeholder="Last Name"></span>
+            </div>
+            <div>
+                <label for="fname">Father's Name:</label>
+                <input type="text" name="fname">
+            </div>
+            <div>
+                <label for="date">Date of Birth</label>
+                <span><input type="number" placeholder="Day"> - <input type="number" placeholder="Month"> - <input
+                        type="number" placeholder="Year"></span>
+            </div>
+            <div>
+                <label for="mnum">Mobile No:</label>
+                <span><input type="num" placeholder="+91"> - <input type="text" name="" id=""></span>
+
+            </div>
+            <div>
+                <label for="email">Email :</label>
+                <input type="text">
+
+            </div>
+            <div>
+                <label for="pass">Password :</label>
+                <input type="password">
+
+            </div>
+            <div>
+                <label for="gender">Gender:</label>
+                <input type="radio"> Male <input type="radio"> Female
+
+            </div>
+            <div>
+                <label for="dep">Department:</label>
+                <input type="checkbox"> CSE
+                <input type="checkbox"> IT
+                <input type="checkbox"> ECE
+                <input type="checkbox"> CIVIL
+                <input type="checkbox"> MECH
+            </div>
+            <div>
+                <label for="">Course:</label>
+                <select name="" id="">
+                    <option value="" placeholder="">IT</option>
+                    <option value="" placeholder="">Computer Science</option>
+                    <option value="" placeholder="">Ectronic Engineering</option>
+                </select>
+            </div>
+            <div>
+                <label for="">Student photo:</label>
+                <input type="file">
+            </div>
+            <div>
+                <label for="">City:</label>
+                <input type="text" name="" id="">
+            </div>
+            <div>
+                <label for="">Address :</label>
+                <textarea name="" id=""></textarea>
+            </div >
+            <div class="button">
+                <button>Register</button>
+            </div>
+
+
+        </main>
+    
+
+</body>
+
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fashion - Shop Clone</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f6f6f6; }
+    .navbar {
+      background: #2874f0;
+      color: #fff;
+      padding: 1rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .navbar .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      letter-spacing: 1px;
+      text-decoration: none;
+      color: #fff;
+    }
+    .navbar .nav-links {
+      display: flex;
+      gap: 2rem;
+    }
+    .navbar .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      padding: 0.5rem 1rem;
+      border-radius: 4px;
+      transition: background 0.2s;
+    }
+    .navbar .nav-links a:hover {
+      background: #1565c0;
+    }
+    .items {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+      margin: 3rem 0;
+    }
+    .item-card {
+      background: #fff;
+      padding: 1.5rem 2rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+      text-align: center;
+      width: 220px;
+    }
+    .item-card img {
+      width: 100px;
+      height: 100px;
+      object-fit: contain;
+      margin-bottom: 1rem;
+    }
+    .item-card .item-name {
+      font-weight: bold;
+      margin-bottom: 0.5rem;
+    }
+    .item-card .item-price {
+      color: #d81b60;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="logo">ShopClone</a>
+    <div class="nav-links">
+      <a href="electronics.html">Electronics</a>
+      <a href="fashion.html">Fashion</a>
+      <a href="#">Home & Kitchen</a>
+      <a href="#">Grocery</a>
+      <a href="#">Toys</a>
+    </div>
+  </nav>
+  <h2 style="text-align:center; margin-top:2rem;">Fashion</h2>
+  <div class="items">
+    <div class="item-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/892/892458.png" alt="T-shirt">
+      <div class="item-name">T-shirt</div>
+      <div class="item-price">₹499</div>
+    </div>
+    <div class="item-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/892/892463.png" alt="Jeans">
+      <div class="item-name">Jeans</div>
+      <div class="item-price">₹999</div>
+    </div>
+    <div class="item-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/892/892457.png" alt="Dress">
+      <div class="item-name">Dress</div>
+      <div class="item-price">₹1,299</div>
+    </div>
+  </div>
+</body>
+</html>

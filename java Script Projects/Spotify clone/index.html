@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify-listen your favourite music here</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li class="brand" ><img src="logo2.png" alt="" width="27px" height="27px">Spotify</li>
+            <li>Home</li>
+            <li>About</li>
+        </ul>
+    </nav>
+    <div class="container">
+        <div class="songsList">
+            <h1 >Best of NCS</h1>
+            <div class="SongsItemContainer">
+                <div class="SongItem">
+                    <img src="cover.jpeg" alt="1">
+                    <span class="songName">Star-Boy</span>
+                    <span class="songlistPlay"><span class="timestamp">4:32 <i id="0" class="fa-solid songItemPlay fa-circle-play fa"></i></span></span>
+                </div>
+                <div class="SongItem">
+                    <img src="cover.jpeg" alt="1">
+                    <span class="songName">Star-Boy</span>
+                    <span class="songlistPlay"><span class="timestamp">4:32 <i id="1" class="fa-solid songItemPlay fa-circle-play fa"></i></span></span>
+                </div>
+                <div class="SongItem">
+                    <img src="cover.jpeg" alt="1">
+                    <span class="songName">Star-Boy</span>
+                    <span class="songlistPlay"><span class="timestamp">4:32 <i id="2" class="fa-solid songItemPlay fa-circle-play fa"></i></span></span>
+                </div>
+                <div class="SongItem">
+                    <img src="cover.jpeg" alt="1">
+                    <span class="songName">Star-Boy</span>
+                    <span class="songlistPlay"><span class="timestamp">4:32 <i id="3" class="fa-solid songItemPlay fa-circle-play fa"></i></span></span>
+                </div>
+                <div class="SongItem">
+                    <img src="cover.jpeg" alt="1">
+                    <span class="songName">Star-Boy</span>
+                    <span class="songlistPlay"><span class="timestamp">4:32 <i id="4" class="fa-solid songItemPlay fa-circle-play fa"></i></span></span>
+                </div>
+                <div class="SongItem">
+                    <img src="cover.jpeg" alt="1">
+                    <span class="songName">Star-Boy</span>
+                    <span class="songlistPlay"><span class="timestamp">4:32 <i id="5" class="fa-solid songItemPlay fa-circle-play fa"></i></span></span>
+                </div>
+                <div class="SongItem">
+                    <img src="cover.jpeg" alt="1">
+                    <span class="songName">Star-Boy</span>
+                    <span class="songlistPlay"><span class="timestamp">4:32 <i id="6" class="fa-solid songItemPlay fa-circle-play fa"></i></span></span>
+                </div>
+                <div class="SongItem">
+                    <img src="cover.jpeg" alt="1">
+                    <span class="songName">Star-Boy</span>
+                    <span class="songlistPlay"><span class="timestamp">4:32 <i id="7" class="fa-solid songItemPlay fa-circle-play fa"></i></span></span>
+                </div>
+                <div class="SongItem">
+                    <img src="cover.jpeg" alt="1">
+                    <span class="songName">Star-Boy</span>
+                    <span class="songlistPlay"><span class="timestamp">4:32 <i id="8" class="fa-solid songItemPlay fa-circle-play fa"></i></span></span>
+                </div>
+            </div>
+        </div>
+        <div class="songsBanner"></div>
+    </div>
+    <div class="bottom">
+        <input type="range" name="range" id="myProgessBar" min="0" max="100">
+        <div class="icons">
+            <i class="fa-solid fa-backward-fast " id="previous"></i>
+            <i class="fa-solid fa-circle-play fa-2xl " id="masterplay"></i>
+            <i class="fa-solid fa-forward-fast" id="next"></i>
+        </div>
+        <div class="songinfo">
+            <img src="musicplay.gif" alt="" id="gif" width="50px" style="display: none;">
+            <span id="masterSongName">Star Boy -Daft Punk</span>
+        </div>
+    </div>
+    <script src="https://kit.fontawesome.com/4f85803ba9.js" crossorigin="anonymous"></script>
+    <script src="index.js"></script>
+</body>
+</html>
