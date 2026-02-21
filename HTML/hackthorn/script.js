@@ -1,7 +1,7 @@
 // QuizMaster Pro - Multi-Step Quiz Platform with Gemini AI Integration
 
 // Gemini API Configuration
-const GEMINI_API_KEY = '';
+const GEMINI_API_KEY = '****';
 const GEMINI_API_URL = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-pro:generateContent';
 
 // --- Data Structure ---

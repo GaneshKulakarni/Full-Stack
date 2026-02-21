@@ -1,0 +1,54 @@
+Routing:
+Routing meand deciding how the server responds to client request.
+ex:
+when a usee visits
+http://localhost:3000/about
+
+the server should decide
+
+what code to send?
+what response to send?
+the decidion is called Routing
+route method:
+
+Method              used for 
+GET                 get the data 
+POST                send the data
+PUT                 update the data
+DELETE              delete the data
+
+Route Paths:
+Route path is the URL patj after domain
+
+app.get('./about',(req,res)=>{
+    res.send("ABout Page")
+});
+
+http://localhost:3000/anbout 
+here/about is the route path 
+
+Route parameter(Dynamic values):
+used when need dynamaic data from URL
+
+app.get('/user/:id',(req,res)=>{
+    res.send("User ID is : +req.params.id);
+});
+http://;localhost:3000/user/1
+
+:id ---> is called Route parameter
+
+this is accessed using req.params.id
+Query parameter :
+these come after question mark ? in URL
+
+http://localhost:3000/search?name=amit&age=22
+
+app.get('/seatch',(req,res)=>{
+    res.send("Name is : " + req.query.name + " Age is : " + req.query.age);
+})
+
+o/p:
+NAme :amit Age:22
+accessed using,
+req.query.name
+req.query.age
